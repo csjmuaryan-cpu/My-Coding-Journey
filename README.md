@@ -9,3 +9,4 @@
 1. **01-C-Language-Core**: Basics of C, Pointers, and Memory Management.
 2. **02-Python-Data-Science**: Automation scripts and Data libraries (Pandas/NumPy).
 3. **04-Logic-Building**: Common logic solved in both C and Python.
+# My-Coding-Journey
